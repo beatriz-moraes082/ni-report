@@ -1,5 +1,5 @@
 window.NI_DATA = {
-  "generated_at": "30/11/2026 23:47",
+  "generated_at": "30/11/2026 23:54",
   "default_view": "total",
   "views": {
     "total": {
@@ -944,16 +944,16 @@ window.NI_DATA = {
         }
       },
       "meta": {
-        "spend": 4465.48,
-        "impressions": 218790,
-        "clicks": 5153,
+        "spend": 4466.38,
+        "impressions": 218817,
+        "clicks": 5154,
         "ctr": 2.36,
         "frequency": 4.36,
         "reach": 50137,
         "leads_form": 268,
         "msg_started": 86,
         "total_meta": 354,
-        "cpl": 12.61,
+        "cpl": 12.62,
         "campaign": {
           "name": "Fundo de Funil | Formulário | Alto padrão | 13/11/25 #TP",
           "status": "ACTIVE",
@@ -3993,9 +3993,9 @@ window.NI_DATA = {
         }
       },
       "meta": {
-        "spend": 15288.57,
-        "impressions": 498638,
-        "clicks": 10946,
+        "spend": 15289.47,
+        "impressions": 498665,
+        "clicks": 10947,
         "ctr": 2.2,
         "frequency": 5.36,
         "reach": 92962,
