@@ -1,12 +1,12 @@
 window.NI_DATA = {
-  "generated_at": "02/12/2026 08:28",
+  "generated_at": "03/12/2026 13:05",
   "default_view": "total",
   "views": {
     "total": {
       "period": {
         "start": "2026-11-01",
-        "end": "2026-12-02",
-        "label": "01/11 a 02/12",
+        "end": "2026-12-03",
+        "label": "01/11 a 03/12",
         "name": "Período total"
       },
       "stats": {
@@ -53,8 +53,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-11-03",
               "end": "2026-12-03",
-              "days_active": 29,
-              "days_left": 1,
+              "days_active": 30,
+              "days_left": 0,
               "start_label": "03/11/26",
               "end_label": "03/12/26",
               "ad_status": "PAUSED",
@@ -77,8 +77,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-04-01",
               "end": "2026-05-01",
-              "days_active": 245,
-              "days_left": -215,
+              "days_active": 246,
+              "days_left": -216,
               "start_label": "01/04/26",
               "end_label": "01/05/26",
               "ad_status": "PAUSED",
@@ -101,8 +101,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-09",
               "end": "2026-07-09",
-              "days_active": 176,
-              "days_left": -146,
+              "days_active": 177,
+              "days_left": -147,
               "start_label": "09/06/26",
               "end_label": "09/07/26",
               "ad_status": "PAUSED",
@@ -125,14 +125,14 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-02-27",
               "end": "2026-03-29",
-              "days_active": 278,
-              "days_left": -248,
+              "days_active": 279,
+              "days_left": -249,
               "start_label": "27/02/26",
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
               "ad_name": "Sensia | Nath/Guilherme/Fernanda",
-              "spend": 0.0,
-              "spend_shared": false
+              "spend": 43.08,
+              "spend_shared": true
             }
           },
           {
@@ -149,14 +149,14 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-02-27",
               "end": "2026-03-29",
-              "days_active": 278,
-              "days_left": -248,
+              "days_active": 279,
+              "days_left": -249,
               "start_label": "27/02/26",
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
               "ad_name": "Sensia | Nath/Guilherme/Fernanda",
-              "spend": 0.0,
-              "spend_shared": false
+              "spend": 43.08,
+              "spend_shared": true
             }
           },
           {
@@ -173,14 +173,14 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-02-27",
               "end": "2026-03-29",
-              "days_active": 278,
-              "days_left": -248,
+              "days_active": 279,
+              "days_left": -249,
               "start_label": "27/02/26",
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
               "ad_name": "Sensia | Nath/Guilherme/Fernanda",
-              "spend": 0.0,
-              "spend_shared": false
+              "spend": 43.08,
+              "spend_shared": true
             }
           },
           {
@@ -197,8 +197,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-16",
               "end": "2026-07-16",
-              "days_active": 169,
-              "days_left": -139,
+              "days_active": 170,
+              "days_left": -140,
               "start_label": "16/06/26",
               "end_label": "16/07/26",
               "ad_status": "ADSET_PAUSED",
@@ -221,8 +221,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-04-27",
               "end": "2026-05-27",
-              "days_active": 219,
-              "days_left": -189,
+              "days_active": 220,
+              "days_left": -190,
               "start_label": "27/04/26",
               "end_label": "27/05/26",
               "ad_status": "PAUSED",
@@ -245,8 +245,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-04-27",
               "end": "2026-05-27",
-              "days_active": 219,
-              "days_left": -189,
+              "days_active": 220,
+              "days_left": -190,
               "start_label": "27/04/26",
               "end_label": "27/05/26",
               "ad_status": "PAUSED",
@@ -269,8 +269,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-07-29",
               "end": "2026-08-28",
-              "days_active": 126,
-              "days_left": -96,
+              "days_active": 127,
+              "days_left": -97,
               "start_label": "29/07/26",
               "end_label": "28/08/26",
               "ad_status": "CAMPAIGN_PAUSED",
@@ -293,8 +293,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-07-29",
               "end": "2026-08-28",
-              "days_active": 126,
-              "days_left": -96,
+              "days_active": 127,
+              "days_left": -97,
               "start_label": "29/07/26",
               "end_label": "28/08/26",
               "ad_status": "CAMPAIGN_PAUSED",
@@ -317,8 +317,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-07-29",
               "end": "2026-08-28",
-              "days_active": 126,
-              "days_left": -96,
+              "days_active": 127,
+              "days_left": -97,
               "start_label": "29/07/26",
               "end_label": "28/08/26",
               "ad_status": "CAMPAIGN_PAUSED",
@@ -341,8 +341,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-05-25",
               "end": "2026-06-24",
-              "days_active": 191,
-              "days_left": -161,
+              "days_active": 192,
+              "days_left": -162,
               "start_label": "25/05/26",
               "end_label": "24/06/26",
               "ad_status": "PAUSED",
@@ -365,8 +365,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-05-28",
               "end": "2026-06-27",
-              "days_active": 188,
-              "days_left": -158,
+              "days_active": 189,
+              "days_left": -159,
               "start_label": "28/05/26",
               "end_label": "27/06/26",
               "ad_status": "PAUSED",
@@ -389,8 +389,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-05-25",
               "end": "2026-06-24",
-              "days_active": 191,
-              "days_left": -161,
+              "days_active": 192,
+              "days_left": -162,
               "start_label": "25/05/26",
               "end_label": "24/06/26",
               "ad_status": "PAUSED",
@@ -413,8 +413,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-09",
               "end": "2026-07-09",
-              "days_active": 176,
-              "days_left": -146,
+              "days_active": 177,
+              "days_left": -147,
               "start_label": "09/06/26",
               "end_label": "09/07/26",
               "ad_status": "PAUSED",
@@ -437,8 +437,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-16",
               "end": "2026-07-16",
-              "days_active": 169,
-              "days_left": -139,
+              "days_active": 170,
+              "days_left": -140,
               "start_label": "16/06/26",
               "end_label": "16/07/26",
               "ad_status": "PAUSED",
@@ -461,8 +461,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-09",
               "end": "2026-07-09",
-              "days_active": 176,
-              "days_left": -146,
+              "days_active": 177,
+              "days_left": -147,
               "start_label": "09/06/26",
               "end_label": "09/07/26",
               "ad_status": "PAUSED",
@@ -485,8 +485,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-18",
               "end": "2026-07-18",
-              "days_active": 167,
-              "days_left": -137,
+              "days_active": 168,
+              "days_left": -138,
               "start_label": "18/06/26",
               "end_label": "18/07/26",
               "ad_status": "PAUSED",
@@ -532,9 +532,11 @@ window.NI_DATA = {
             "29/11",
             "30/11",
             "01/12",
-            "02/12"
+            "02/12",
+            "03/12"
           ],
           "total": [
+            0,
             0,
             0,
             0,
@@ -600,9 +602,11 @@ window.NI_DATA = {
             0,
             0,
             0,
+            0,
             0
           ],
           "atend": [
+            0,
             0,
             0,
             0,
@@ -668,9 +672,11 @@ window.NI_DATA = {
             0,
             0,
             0,
+            0,
             0
           ],
           "qual": [
+            0,
             0,
             0,
             0,
@@ -736,21 +742,22 @@ window.NI_DATA = {
             0,
             0,
             0,
+            0,
             0
           ]
         }
       },
       "meta": {
-        "spend": 1733.41,
-        "impressions": 75201,
-        "clicks": 2356,
-        "ctr": 3.13,
-        "frequency": 3.47,
-        "reach": 21684,
-        "leads_form": 137,
-        "msg_started": 54,
-        "total_meta": 191,
-        "cpl": 9.08,
+        "spend": 1823.28,
+        "impressions": 78589,
+        "clicks": 2437,
+        "ctr": 3.1,
+        "frequency": 3.55,
+        "reach": 22154,
+        "leads_form": 143,
+        "msg_started": 59,
+        "total_meta": 202,
+        "cpl": 9.03,
         "campaign": {
           "name": "Fundo de Funil | Formulário | Alto padrão | 13/11/25 #TP",
           "status": "ACTIVE",
@@ -796,8 +803,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-09",
               "end": "2026-07-09",
-              "days_active": 176,
-              "days_left": -146,
+              "days_active": 177,
+              "days_left": -147,
               "start_label": "09/06/26",
               "end_label": "09/07/26",
               "ad_status": "PAUSED",
@@ -844,8 +851,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-02-27",
               "end": "2026-03-29",
-              "days_active": 278,
-              "days_left": -248,
+              "days_active": 279,
+              "days_left": -249,
               "start_label": "27/02/26",
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
@@ -868,8 +875,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-16",
               "end": "2026-07-16",
-              "days_active": 169,
-              "days_left": -139,
+              "days_active": 170,
+              "days_left": -140,
               "start_label": "16/06/26",
               "end_label": "16/07/26",
               "ad_status": "ADSET_PAUSED",
@@ -892,8 +899,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-02-27",
               "end": "2026-03-29",
-              "days_active": 278,
-              "days_left": -248,
+              "days_active": 279,
+              "days_left": -249,
               "start_label": "27/02/26",
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
@@ -916,8 +923,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-04-27",
               "end": "2026-05-27",
-              "days_active": 219,
-              "days_left": -189,
+              "days_active": 220,
+              "days_left": -190,
               "start_label": "27/04/26",
               "end_label": "27/05/26",
               "ad_status": "PAUSED",
@@ -940,8 +947,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-04-01",
               "end": "2026-05-01",
-              "days_active": 245,
-              "days_left": -215,
+              "days_active": 246,
+              "days_left": -216,
               "start_label": "01/04/26",
               "end_label": "01/05/26",
               "ad_status": "PAUSED",
@@ -964,8 +971,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-02-27",
               "end": "2026-03-29",
-              "days_active": 278,
-              "days_left": -248,
+              "days_active": 279,
+              "days_left": -249,
               "start_label": "27/02/26",
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
@@ -988,8 +995,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-11-03",
               "end": "2026-12-03",
-              "days_active": 29,
-              "days_left": 1,
+              "days_active": 30,
+              "days_left": 0,
               "start_label": "03/11/26",
               "end_label": "03/12/26",
               "ad_status": "PAUSED",
@@ -1012,8 +1019,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-04-27",
               "end": "2026-05-27",
-              "days_active": 219,
-              "days_left": -189,
+              "days_active": 220,
+              "days_left": -190,
               "start_label": "27/04/26",
               "end_label": "27/05/26",
               "ad_status": "PAUSED",
@@ -1036,8 +1043,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-07-29",
               "end": "2026-08-28",
-              "days_active": 126,
-              "days_left": -96,
+              "days_active": 127,
+              "days_left": -97,
               "start_label": "29/07/26",
               "end_label": "28/08/26",
               "ad_status": "CAMPAIGN_PAUSED",
@@ -1060,8 +1067,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-07-29",
               "end": "2026-08-28",
-              "days_active": 126,
-              "days_left": -96,
+              "days_active": 127,
+              "days_left": -97,
               "start_label": "29/07/26",
               "end_label": "28/08/26",
               "ad_status": "CAMPAIGN_PAUSED",
@@ -1084,8 +1091,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-07-29",
               "end": "2026-08-28",
-              "days_active": 126,
-              "days_left": -96,
+              "days_active": 127,
+              "days_left": -97,
               "start_label": "29/07/26",
               "end_label": "28/08/26",
               "ad_status": "CAMPAIGN_PAUSED",
@@ -1108,8 +1115,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-05-25",
               "end": "2026-06-24",
-              "days_active": 191,
-              "days_left": -161,
+              "days_active": 192,
+              "days_left": -162,
               "start_label": "25/05/26",
               "end_label": "24/06/26",
               "ad_status": "PAUSED",
@@ -1132,8 +1139,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-05-28",
               "end": "2026-06-27",
-              "days_active": 188,
-              "days_left": -158,
+              "days_active": 189,
+              "days_left": -159,
               "start_label": "28/05/26",
               "end_label": "27/06/26",
               "ad_status": "PAUSED",
@@ -1156,8 +1163,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-05-25",
               "end": "2026-06-24",
-              "days_active": 191,
-              "days_left": -161,
+              "days_active": 192,
+              "days_left": -162,
               "start_label": "25/05/26",
               "end_label": "24/06/26",
               "ad_status": "PAUSED",
@@ -1180,8 +1187,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-09",
               "end": "2026-07-09",
-              "days_active": 176,
-              "days_left": -146,
+              "days_active": 177,
+              "days_left": -147,
               "start_label": "09/06/26",
               "end_label": "09/07/26",
               "ad_status": "PAUSED",
@@ -1204,8 +1211,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-16",
               "end": "2026-07-16",
-              "days_active": 169,
-              "days_left": -139,
+              "days_active": 170,
+              "days_left": -140,
               "start_label": "16/06/26",
               "end_label": "16/07/26",
               "ad_status": "PAUSED",
@@ -1228,8 +1235,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-09",
               "end": "2026-07-09",
-              "days_active": 176,
-              "days_left": -146,
+              "days_active": 177,
+              "days_left": -147,
               "start_label": "09/06/26",
               "end_label": "09/07/26",
               "ad_status": "PAUSED",
@@ -1252,8 +1259,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-18",
               "end": "2026-07-18",
-              "days_active": 167,
-              "days_left": -137,
+              "days_active": 168,
+              "days_left": -138,
               "start_label": "18/06/26",
               "end_label": "18/07/26",
               "ad_status": "PAUSED",
@@ -1660,8 +1667,8 @@ window.NI_DATA = {
     "maio": {
       "period": {
         "start": "2026-05-01",
-        "end": "2026-12-02",
-        "label": "01/05 a 02/12",
+        "end": "2026-12-03",
+        "label": "01/05 a 03/12",
         "name": "Maio"
       },
       "stats": {
@@ -1693,8 +1700,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-11-03",
               "end": "2026-12-03",
-              "days_active": 29,
-              "days_left": 1,
+              "days_active": 30,
+              "days_left": 0,
               "start_label": "03/11/26",
               "end_label": "03/12/26",
               "ad_status": "PAUSED",
@@ -1717,8 +1724,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-18",
               "end": "2026-07-18",
-              "days_active": 167,
-              "days_left": -137,
+              "days_active": 168,
+              "days_left": -138,
               "start_label": "18/06/26",
               "end_label": "18/07/26",
               "ad_status": "PAUSED",
@@ -1741,8 +1748,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-04-27",
               "end": "2026-05-27",
-              "days_active": 219,
-              "days_left": -189,
+              "days_active": 220,
+              "days_left": -190,
               "start_label": "27/04/26",
               "end_label": "27/05/26",
               "ad_status": "PAUSED",
@@ -1765,8 +1772,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-07-29",
               "end": "2026-08-28",
-              "days_active": 126,
-              "days_left": -96,
+              "days_active": 127,
+              "days_left": -97,
               "start_label": "29/07/26",
               "end_label": "28/08/26",
               "ad_status": "CAMPAIGN_PAUSED",
@@ -1789,8 +1796,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-07-29",
               "end": "2026-08-28",
-              "days_active": 126,
-              "days_left": -96,
+              "days_active": 127,
+              "days_left": -97,
               "start_label": "29/07/26",
               "end_label": "28/08/26",
               "ad_status": "CAMPAIGN_PAUSED",
@@ -1813,8 +1820,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-05-25",
               "end": "2026-06-24",
-              "days_active": 191,
-              "days_left": -161,
+              "days_active": 192,
+              "days_left": -162,
               "start_label": "25/05/26",
               "end_label": "24/06/26",
               "ad_status": "PAUSED",
@@ -1837,8 +1844,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-16",
               "end": "2026-07-16",
-              "days_active": 169,
-              "days_left": -139,
+              "days_active": 170,
+              "days_left": -140,
               "start_label": "16/06/26",
               "end_label": "16/07/26",
               "ad_status": "ADSET_PAUSED",
@@ -1861,8 +1868,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-02-27",
               "end": "2026-03-29",
-              "days_active": 278,
-              "days_left": -248,
+              "days_active": 279,
+              "days_left": -249,
               "start_label": "27/02/26",
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
@@ -1885,8 +1892,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-02-27",
               "end": "2026-03-29",
-              "days_active": 278,
-              "days_left": -248,
+              "days_active": 279,
+              "days_left": -249,
               "start_label": "27/02/26",
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
@@ -1909,8 +1916,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-02-27",
               "end": "2026-03-29",
-              "days_active": 278,
-              "days_left": -248,
+              "days_active": 279,
+              "days_left": -249,
               "start_label": "27/02/26",
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
@@ -1933,8 +1940,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-16",
               "end": "2026-07-16",
-              "days_active": 169,
-              "days_left": -139,
+              "days_active": 170,
+              "days_left": -140,
               "start_label": "16/06/26",
               "end_label": "16/07/26",
               "ad_status": "PAUSED",
@@ -1957,8 +1964,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-05-28",
               "end": "2026-06-27",
-              "days_active": 188,
-              "days_left": -158,
+              "days_active": 189,
+              "days_left": -159,
               "start_label": "28/05/26",
               "end_label": "27/06/26",
               "ad_status": "PAUSED",
@@ -1981,8 +1988,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-09",
               "end": "2026-07-09",
-              "days_active": 176,
-              "days_left": -146,
+              "days_active": 177,
+              "days_left": -147,
               "start_label": "09/06/26",
               "end_label": "09/07/26",
               "ad_status": "PAUSED",
@@ -2029,8 +2036,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-09",
               "end": "2026-07-09",
-              "days_active": 176,
-              "days_left": -146,
+              "days_active": 177,
+              "days_left": -147,
               "start_label": "09/06/26",
               "end_label": "09/07/26",
               "ad_status": "PAUSED",
@@ -2053,8 +2060,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-07-29",
               "end": "2026-08-28",
-              "days_active": 126,
-              "days_left": -96,
+              "days_active": 127,
+              "days_left": -97,
               "start_label": "29/07/26",
               "end_label": "28/08/26",
               "ad_status": "CAMPAIGN_PAUSED",
@@ -2077,8 +2084,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-05-25",
               "end": "2026-06-24",
-              "days_active": 191,
-              "days_left": -161,
+              "days_active": 192,
+              "days_left": -162,
               "start_label": "25/05/26",
               "end_label": "24/06/26",
               "ad_status": "PAUSED",
@@ -2101,8 +2108,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-06-09",
               "end": "2026-07-09",
-              "days_active": 176,
-              "days_left": -146,
+              "days_active": 177,
+              "days_left": -147,
               "start_label": "09/06/26",
               "end_label": "09/07/26",
               "ad_status": "PAUSED",
@@ -2125,8 +2132,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-04-01",
               "end": "2026-05-01",
-              "days_active": 245,
-              "days_left": -215,
+              "days_active": 246,
+              "days_left": -216,
               "start_label": "01/04/26",
               "end_label": "01/05/26",
               "ad_status": "PAUSED",
@@ -2149,8 +2156,8 @@ window.NI_DATA = {
             "timing": {
               "start": "2026-04-27",
               "end": "2026-05-27",
-              "days_active": 219,
-              "days_left": -189,
+              "days_active": 220,
+              "days_left": -190,
               "start_label": "27/04/26",
               "end_label": "27/05/26",
               "ad_status": "PAUSED",
@@ -2491,7 +2498,8 @@ window.NI_DATA = {
             "29/11",
             "30/11",
             "01/12",
-            "02/12"
+            "02/12",
+            "03/12"
           ],
           "total": [
             4,
@@ -2709,6 +2717,7 @@ window.NI_DATA = {
             0,
             0,
             0,
+            0,
             0
           ],
           "perda": [
@@ -2800,6 +2809,7 @@ window.NI_DATA = {
             0,
             0,
             2,
+            0,
             0,
             0,
             0,
@@ -3145,6 +3155,7 @@ window.NI_DATA = {
             0,
             0,
             0,
+            0,
             0
           ],
           "visita": [
@@ -3363,6 +3374,7 @@ window.NI_DATA = {
             0,
             0,
             0,
+            0,
             0
           ],
           "qual": [
@@ -3381,6 +3393,7 @@ window.NI_DATA = {
             0,
             0,
             1,
+            0,
             0,
             0,
             0,
@@ -3799,21 +3812,22 @@ window.NI_DATA = {
             0,
             0,
             0,
+            0,
             0
           ]
         }
       },
       "meta": {
-        "spend": 15411.78,
-        "impressions": 503995,
-        "clicks": 11084,
+        "spend": 15501.65,
+        "impressions": 507383,
+        "clicks": 11165,
         "ctr": 2.2,
-        "frequency": 5.38,
-        "reach": 93747,
-        "leads_form": 696,
-        "msg_started": 192,
-        "total_meta": 888,
-        "cpl": 17.36,
+        "frequency": 5.4,
+        "reach": 93941,
+        "leads_form": 702,
+        "msg_started": 197,
+        "total_meta": 899,
+        "cpl": 17.24,
         "campaign": {
           "name": "Fundo de Funil | Formulário | Alto padrão | 13/11/25 #TP",
           "status": "ACTIVE",
