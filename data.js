@@ -1,12 +1,12 @@
 window.NI_DATA = {
-  "generated_at": "08/12/2026 00:18",
+  "generated_at": "08/12/2026 22:12",
   "default_view": "total",
   "views": {
     "total": {
       "period": {
         "start": "2026-11-01",
-        "end": "2026-12-07",
-        "label": "01/11 a 07/12",
+        "end": "2026-12-08",
+        "label": "01/11 a 08/12",
         "name": "Período total"
       },
       "stats": {
@@ -131,7 +131,7 @@ window.NI_DATA = {
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
               "ad_name": "Sensia | Nath/Guilherme/Fernanda",
-              "spend": 129.8,
+              "spend": 132.11,
               "spend_shared": true
             }
           },
@@ -155,7 +155,7 @@ window.NI_DATA = {
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
               "ad_name": "Sensia | Nath/Guilherme/Fernanda",
-              "spend": 129.8,
+              "spend": 132.11,
               "spend_shared": true
             }
           },
@@ -179,7 +179,7 @@ window.NI_DATA = {
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
               "ad_name": "Sensia | Nath/Guilherme/Fernanda",
-              "spend": 129.8,
+              "spend": 132.11,
               "spend_shared": true
             }
           },
@@ -537,9 +537,11 @@ window.NI_DATA = {
             "04/12",
             "05/12",
             "06/12",
-            "07/12"
+            "07/12",
+            "08/12"
           ],
           "total": [
+            0,
             0,
             0,
             0,
@@ -615,9 +617,11 @@ window.NI_DATA = {
             0,
             0,
             0,
+            0,
             0
           ],
           "atend": [
+            0,
             0,
             0,
             0,
@@ -693,9 +697,11 @@ window.NI_DATA = {
             0,
             0,
             0,
+            0,
             0
           ],
           "qual": [
+            0,
             0,
             0,
             0,
@@ -771,21 +777,22 @@ window.NI_DATA = {
             0,
             0,
             0,
+            0,
             0
           ]
         }
       },
       "meta": {
-        "spend": 2287.72,
-        "impressions": 95901,
-        "clicks": 2892,
-        "ctr": 3.02,
+        "spend": 2367.16,
+        "impressions": 98822,
+        "clicks": 2978,
+        "ctr": 3.01,
         "frequency": 3.85,
-        "reach": 24930,
-        "leads_form": 159,
-        "msg_started": 71,
-        "total_meta": 230,
-        "cpl": 9.95,
+        "reach": 25659,
+        "leads_form": 162,
+        "msg_started": 73,
+        "total_meta": 235,
+        "cpl": 10.07,
         "campaign": {
           "name": "Fundo de Funil | Formulário | Alto padrão | 13/11/25 #TP",
           "status": "ACTIVE",
@@ -1695,8 +1702,8 @@ window.NI_DATA = {
     "maio": {
       "period": {
         "start": "2026-05-01",
-        "end": "2026-12-07",
-        "label": "01/05 a 07/12",
+        "end": "2026-12-08",
+        "label": "01/05 a 08/12",
         "name": "Maio"
       },
       "stats": {
@@ -2531,7 +2538,8 @@ window.NI_DATA = {
             "04/12",
             "05/12",
             "06/12",
-            "07/12"
+            "07/12",
+            "08/12"
           ],
           "total": [
             4,
@@ -2754,6 +2762,7 @@ window.NI_DATA = {
             0,
             0,
             0,
+            0,
             0
           ],
           "perda": [
@@ -2845,6 +2854,7 @@ window.NI_DATA = {
             0,
             0,
             2,
+            0,
             0,
             0,
             0,
@@ -3200,6 +3210,7 @@ window.NI_DATA = {
             0,
             0,
             0,
+            0,
             0
           ],
           "visita": [
@@ -3423,6 +3434,7 @@ window.NI_DATA = {
             0,
             0,
             0,
+            0,
             0
           ],
           "qual": [
@@ -3441,6 +3453,7 @@ window.NI_DATA = {
             0,
             0,
             1,
+            0,
             0,
             0,
             0,
@@ -3869,20 +3882,21 @@ window.NI_DATA = {
             0,
             0,
             0,
+            0,
             0
           ]
         }
       },
       "meta": {
-        "spend": 15966.09,
-        "impressions": 524695,
-        "clicks": 11620,
-        "ctr": 2.21,
-        "frequency": 5.49,
-        "reach": 95528,
-        "leads_form": 718,
-        "msg_started": 209,
-        "total_meta": 927,
+        "spend": 16045.53,
+        "impressions": 527616,
+        "clicks": 11706,
+        "ctr": 2.22,
+        "frequency": 5.5,
+        "reach": 96012,
+        "leads_form": 721,
+        "msg_started": 211,
+        "total_meta": 932,
         "cpl": 17.22,
         "campaign": {
           "name": "Fundo de Funil | Formulário | Alto padrão | 13/11/25 #TP",
