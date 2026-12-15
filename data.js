@@ -1,5 +1,5 @@
 window.NI_DATA = {
-  "generated_at": "15/12/2026 08:05",
+  "generated_at": "15/12/2026 08:16",
   "default_view": "total",
   "views": {
     "total": {
@@ -443,7 +443,7 @@ window.NI_DATA = {
               "end_label": "09/01/27",
               "ad_status": "ACTIVE",
               "ad_name": "Edifício Gênesis | Gedson",
-              "spend": 33.28,
+              "spend": 33.33,
               "spend_shared": false
             }
           },
@@ -832,8 +832,8 @@ window.NI_DATA = {
         }
       },
       "meta": {
-        "spend": 2989.78,
-        "impressions": 121411,
+        "spend": 2990.08,
+        "impressions": 121425,
         "clicks": 3498,
         "ctr": 2.88,
         "frequency": 3.93,
@@ -2030,7 +2030,7 @@ window.NI_DATA = {
               "end_label": "09/01/27",
               "ad_status": "ACTIVE",
               "ad_name": "Edifício Gênesis | Gedson",
-              "spend": 33.28,
+              "spend": 33.33,
               "spend_shared": false
             }
           },
@@ -3986,8 +3986,8 @@ window.NI_DATA = {
         }
       },
       "meta": {
-        "spend": 16668.15,
-        "impressions": 550205,
+        "spend": 16668.45,
+        "impressions": 550219,
         "clicks": 12226,
         "ctr": 2.22,
         "frequency": 5.53,
