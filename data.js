@@ -1,5 +1,5 @@
 window.NI_DATA = {
-  "generated_at": "16/12/2026 04:56",
+  "generated_at": "16/12/2026 20:08",
   "default_view": "total",
   "views": {
     "total": {
@@ -131,7 +131,7 @@ window.NI_DATA = {
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
               "ad_name": "Sensia | Nath/Guilherme/Fernanda",
-              "spend": 277.18,
+              "spend": 284.09,
               "spend_shared": true
             }
           },
@@ -155,7 +155,7 @@ window.NI_DATA = {
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
               "ad_name": "Sensia | Nath/Guilherme/Fernanda",
-              "spend": 277.18,
+              "spend": 284.09,
               "spend_shared": true
             }
           },
@@ -179,7 +179,7 @@ window.NI_DATA = {
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
               "ad_name": "Sensia | Nath/Guilherme/Fernanda",
-              "spend": 277.18,
+              "spend": 284.09,
               "spend_shared": true
             }
           },
@@ -443,7 +443,7 @@ window.NI_DATA = {
               "end_label": "09/01/27",
               "ad_status": "ACTIVE",
               "ad_name": "Edifício Gênesis | Gedson",
-              "spend": 37.69,
+              "spend": 39.1,
               "spend_shared": false
             }
           },
@@ -839,16 +839,16 @@ window.NI_DATA = {
         }
       },
       "meta": {
-        "spend": 3071.34,
-        "impressions": 124335,
-        "clicks": 3566,
+        "spend": 3093.88,
+        "impressions": 124927,
+        "clicks": 3580,
         "ctr": 2.87,
-        "frequency": 3.94,
-        "reach": 31588,
+        "frequency": 3.95,
+        "reach": 31633,
         "leads_form": 174,
         "msg_started": 79,
         "total_meta": 253,
-        "cpl": 12.14,
+        "cpl": 12.23,
         "campaign": {
           "name": "Fundo de Funil | Formulário | Alto padrão | 13/11/25 #TP",
           "status": "ACTIVE",
@@ -2037,7 +2037,7 @@ window.NI_DATA = {
               "end_label": "09/01/27",
               "ad_status": "ACTIVE",
               "ad_name": "Edifício Gênesis | Gedson",
-              "spend": 37.69,
+              "spend": 39.1,
               "spend_shared": false
             }
           },
@@ -4000,16 +4000,16 @@ window.NI_DATA = {
         }
       },
       "meta": {
-        "spend": 16749.71,
-        "impressions": 553129,
-        "clicks": 12294,
+        "spend": 16772.25,
+        "impressions": 553721,
+        "clicks": 12308,
         "ctr": 2.22,
         "frequency": 5.56,
         "reach": 99569,
         "leads_form": 733,
         "msg_started": 217,
         "total_meta": 950,
-        "cpl": 17.63,
+        "cpl": 17.66,
         "campaign": {
           "name": "Fundo de Funil | Formulário | Alto padrão | 13/11/25 #TP",
           "status": "ACTIVE",
