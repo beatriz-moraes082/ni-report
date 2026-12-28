@@ -1,5 +1,5 @@
 window.NI_DATA = {
-  "generated_at": "28/12/2026 21:15",
+  "generated_at": "28/12/2026 21:20",
   "default_view": "total",
   "views": {
     "total": {
@@ -131,7 +131,7 @@ window.NI_DATA = {
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
               "ad_name": "Sensia | Nath/Guilherme/Fernanda",
-              "spend": 358.01,
+              "spend": 358.3,
               "spend_shared": true
             }
           },
@@ -155,7 +155,7 @@ window.NI_DATA = {
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
               "ad_name": "Sensia | Nath/Guilherme/Fernanda",
-              "spend": 358.01,
+              "spend": 358.3,
               "spend_shared": true
             }
           },
@@ -179,7 +179,7 @@ window.NI_DATA = {
               "end_label": "29/03/26",
               "ad_status": "PAUSED",
               "ad_name": "Sensia | Nath/Guilherme/Fernanda",
-              "spend": 358.01,
+              "spend": 358.3,
               "spend_shared": true
             }
           },
@@ -923,8 +923,8 @@ window.NI_DATA = {
         }
       },
       "meta": {
-        "spend": 3551.1,
-        "impressions": 142156,
+        "spend": 3551.39,
+        "impressions": 142166,
         "clicks": 3964,
         "ctr": 2.79,
         "frequency": 4.18,
@@ -4168,8 +4168,8 @@ window.NI_DATA = {
         }
       },
       "meta": {
-        "spend": 17229.47,
-        "impressions": 570950,
+        "spend": 17229.76,
+        "impressions": 570960,
         "clicks": 12692,
         "ctr": 2.22,
         "frequency": 5.69,
